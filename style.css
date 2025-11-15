@@ -1,0 +1,49 @@
+:root {
+  --primary: #0E3443;
+  --secondary: #257039;
+  --bg: #FFF9E6;
+  --text: #2D3436;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  background-color: var(--primary) !important;
+}
+
+.btn-success {
+  background-color: var(--secondary) !important;
+  border-color: var(--secondary) !important;
+}
+
+.banner img {
+  height: 700px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+}
+
+/* Recibo PDF: estilo limpio */
